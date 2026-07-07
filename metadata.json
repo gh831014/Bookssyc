@@ -1,0 +1,6 @@
+{
+  "name": "双循环迭代式书籍知识图谱生成系统",
+  "description": "基于双重循环+DoD（Definition of Done）完成定义校验的书籍知识图谱生成系统，支持多源输入、内循环章节穷举、外循环全局融合与节点对齐，提供高精度、高完整度的多维知识图谱可视化及报告导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
